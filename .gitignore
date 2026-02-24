@@ -1,0 +1,22 @@
+# ===== Arquivos compilados =====
+*.exe
+*.out
+*.o
+*.obj
+
+# ===== Arquivos temporários =====
+*.log
+*.tmp
+*.bak
+
+# ===== Arquivos de IDE (Dev-C++) =====
+*.layout
+*.depend
+*.dev
+
+# ===== Pasta de build futura =====
+build/
+
+# ===== Arquivos do sistema =====
+.DS_Store
+Thumbs.db
