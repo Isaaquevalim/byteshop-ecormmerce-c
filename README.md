@@ -66,10 +66,11 @@ Aplicar conceitos fundamentais de programação estruturada e simular o funciona
 
 ## 🎥 Demonstração
 
-Apresentação técnica e de negócio do sistema:
+### 📌 Apresentação Técnica
+🔗https://www.youtube.com/watch?v=ZZ6mGM6zWow 
 
-https://www.youtube.com/watch?v=ZZ6mGM6zWow (técnica)
-https://www.youtube.com/watch?v=MswymCjQ_hU (de negócios)
+### 📌 Apresentação de Negócio
+🔗https://www.youtube.com/watch?v=MswymCjQ_hU 
 
 ---
 
